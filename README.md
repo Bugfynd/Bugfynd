@@ -63,7 +63,7 @@
 
 <div align="center">
 
-📍 Gachibowli, Hyderabad, India · 📞 +91-8142075404 · ✉️ contact@bugfynd.com
+📍 Hyderabad, Telangana · Visakhapatnam, Andhra Pradesh · 📞 India +91-81420 75404 · Canada +1-647-558-5080 · ✉️ contact@bugfynd.com
 
 **Let's find the bugs before someone else does.**
 
